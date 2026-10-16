@@ -5,5 +5,8 @@
   "scripts": {
     "start": "node server.js",
     "test": "node scripts/setup.js"
+  },
+  "optionalDependencies": {
+    "wanwan-app": "github:cxy242/wanwan-app#6397635afe68693a8f94f0dbe7c6b71ad67d73f9"
   }
 }
